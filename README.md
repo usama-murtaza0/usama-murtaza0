@@ -9,6 +9,7 @@ Ruby on Rails engineer with 4+ years building production SaaS platforms — insu
 - A MERN → Rails 7 migration with role-based access controls and interactive ECharts dashboards
 - Rails 3/4 → 6 upgrades for IUCN's Red List UK platform
 - [NexusMarket](https://github.com/usama-murtaza0/NexusMarket) — multi-tenant e-commerce in Rails 8: row-level tenancy, pessimistic stock locking, race-condition specs
+- [ImportPulse](https://github.com/usama-murtaza0/ImportPulse) — idempotent CSV import pipeline: batched Sidekiq jobs safe under retries, live progress via Turbo Streams
 
 **Find me:** [LinkedIn](https://www.linkedin.com/in/usama-murtaza-54549b246/) · usamamurtaza0@gmail.com
 
