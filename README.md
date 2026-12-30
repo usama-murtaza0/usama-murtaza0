@@ -1,6 +1,6 @@
 ### Hi, I'm Usama 👋
 
-Ruby on Rails engineer with 4+ years building production SaaS platforms — insurance, analytics, and biodiversity data.
+Senior Ruby on Rails engineer experienced with building production SaaS platforms — insurance, analytics, and biodiversity data.
 
 **Stack:** Rails 3–8 · Hotwire (Turbo, Stimulus) · PostgreSQL · ClickHouse · Sidekiq · Tailwind CSS · RSpec / Selenium
 
